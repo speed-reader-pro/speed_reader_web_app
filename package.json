@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "defuddle": "^0.19.9"
+    "defuddle": "^0.19.13"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
